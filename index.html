@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Apollo Cars Hagenow — KFZ-Werkstatt, Vermietung & Baumaschinenservice</title>
   <meta name="description" content="Apollo Cars Hagenow: KFZ-Meisterbetrieb, Fahrzeug-, Transporter- & Quad-Vermietung sowie Baumaschinenservice unter einem Dach. Reparatur, HU/AU, Diagnose, Reifenservice, Abschleppdienst in Hagenow.">
-  <meta name="theme-color" content="#0E0E0E">
+  <meta name="theme-color" content="#0D0D0F">
   <link rel="canonical" href="https://www.apollocars.de/">
 
   <!-- Open Graph / Social -->
@@ -15,19 +15,27 @@
   <meta property="og:title" content="Apollo Cars Hagenow — Werkstatt, Vermietung & Baumaschinenservice">
   <meta property="og:description" content="KFZ-Meisterbetrieb, Vermietung und Baumaschinenservice unter einem Dach in Hagenow. Ehrlich, fair und zuverlässig.">
   <meta property="og:url" content="https://www.apollocars.de/">
-  <meta property="og:image" content="https://www.apollocars.de/assets/img/logo-full.jpg">
+  <meta property="og:image" content="https://www.apollocars.de/assets/img/og-image_1200x630.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.apollocars.de/assets/img/og-image_1200x630.jpg">
 
-  <!-- Favicons -->
-  <link rel="icon" type="image/png" href="assets/img/favicon.png">
-  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <!-- Favicons, Wurzel von Website/ -->
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
 
   <!-- Erstes Film-Frame vorladen. Media-Queries identisch zu PORTRAIT_QUERY/HD_QUERY in intro.js halten. -->
   <link rel="preload" href="assets/intro/hd/f_0001.webp" as="image" media="(min-width: 1800px), (min-width: 1000px) and (min-resolution: 1.5dppx)">
   <link rel="preload" href="assets/intro/sd/f_0001.webp" as="image" media="(max-width: 1799px) and (max-resolution: 1.49dppx) and (hover: hover), (max-width: 999px) and (hover: hover), (orientation: landscape) and (max-width: 999px)">
   <link rel="preload" href="assets/intro/portrait/f_0001.webp" as="image" media="(max-width: 900px) and (orientation: portrait) and (hover: none) and (pointer: coarse)">
 
-  <link rel="stylesheet" href="assets/css/style.css?v=3">
+  <link rel="stylesheet" href="assets/css/style.css?v=8">
   <script>
     // Scroll-Film nur mit JS und ohne "Bewegung reduzieren", sonst statisches Schlussbild
     if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('intro-js', 'intro-active');
@@ -39,7 +47,8 @@
     "@context": "https://schema.org",
     "@type": "AutoRepair",
     "name": "Apollo Cars Hagenow",
-    "image": "https://www.apollocars.de/assets/img/logo-full.jpg",
+    "image": "https://www.apollocars.de/assets/img/og-image_1200x630.jpg",
+    "logo": "https://www.apollocars.de/assets/img/logo-signet-512.png",
     "url": "https://www.apollocars.de/",
     "telephone": "+4915204156629",
     "email": "info@apollocars.de",
@@ -74,7 +83,10 @@
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="#top" aria-label="Apollo Cars Hagenow — Startseite">
-      <img src="assets/img/logo-header.png" alt="Apollo Cars Hagenow" width="600" height="200">
+      <picture>
+        <source srcset="assets/img/header-logo_farbig-dunkel.svg" type="image/svg+xml">
+        <img src="assets/img/header-logo_farbig-dunkel.png" alt="Apollo Cars Hagenow" width="378" height="128">
+      </picture>
     </a>
 
     <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Menü öffnen">
@@ -345,7 +357,7 @@
 </section>
 
 <!-- ====================== KONTAKT ====================== -->
-<section class="section section--light" id="kontakt">
+<section class="section section--alt" id="kontakt">
   <div class="container">
     <div class="section-head">
       <p class="kicker">Kontakt</p>
@@ -466,7 +478,10 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <img class="f-logo" src="assets/img/logo-header.png" alt="Apollo Cars Hagenow" width="600" height="200">
+        <picture>
+          <source srcset="assets/img/header-logo_farbig-dunkel.svg" type="image/svg+xml">
+          <img class="f-logo" src="assets/img/header-logo_farbig-dunkel.png" alt="Apollo Cars Hagenow" width="378" height="128">
+        </picture>
         <p class="f-about">KFZ-Meisterbetrieb, Vermietung und Baumaschinenservice unter einem Dach — ehrlich, fair und zuverlässig in Hagenow.</p>
       </div>
       <div>
@@ -505,7 +520,7 @@
   </div>
 </footer>
 
-<script src="assets/js/intro.js?v=4"></script>
-<script src="assets/js/main.js?v=3"></script>
+<script src="assets/js/intro.js?v=5"></script>
+<script src="assets/js/main.js?v=4"></script>
 </body>
 </html>
